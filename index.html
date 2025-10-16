@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Verify Your Certificate</title>
+    <link rel="stylesheet" type="text/css" href="style.css">
+</head>
+<body>
+<div class="container">
+    <h2>Verify Your Certificate</h2>
+    <p>Validate your expertise with confidence! Verify your Tally certification now and showcase your accredited skills to potential employers.</p>
+<div  class="image-container">
+        <img src="certificate-banner for nice tech.png" alt="certificate-banner" width="200">
+</div>
+    <form id="verifyForm" onsubmit="return false;">
+        <input type="text" id="certNumber" placeholder="Enter Certificate Number" required><br>
+        <br><span>OR</span><br><br>
+        <input type="text" id="certDate" placeholder="Date of Birth (DD/MM/YYYY)" required><br>
+        <input type="text" id="enrollNumber" placeholder="Enrollment Number" required><br>
+        <button type="button" onclick="verifyCertificate()">Verify Certificate</button>
+    </form>
+    <div id="result"></div>
+</div>
+<script src="script.js"></script>
+</body>
+</html>
